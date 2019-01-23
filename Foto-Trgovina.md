@@ -1,4 +1,3 @@
-# PROJEKT: Git - skupni repozitorij in sledenje napakam
 ## Kaj je vsebina projekta?
 Vsebina projekta bo simuliranje spremljanja razvoja (programiranje) spletne storitve, ki smo jo izbrali v okviru naloge "Načrtovanje spletne strani". Vsebina težav, oznak, faz in mejnikov projekta naj odraža vsebino izbrane spletne storitve.
 
